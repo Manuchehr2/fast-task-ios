@@ -1,0 +1,16 @@
+/* 
+  Localizable.strings
+  fast-task-ios
+
+  Created by TAJSOFT GROUP on 16/10/25.
+  
+*/
+
+"balance_top_up" = "%d СМН";
+"top_up" = "Пополнить";
+"fresh_tasks" = "Свежие задачи";
+"search" = "Поиск";
+"minutes_ago" = "%d минут назад"; // %d — место для числа минут
+"category" = "Категория";
+"new" = "Новые";
+
